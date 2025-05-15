@@ -1,4 +1,4 @@
-# 🗺️ Project Roadmap
+
 
 ## Q2 2025 - Foundation Enhancement
 ### Core Features
