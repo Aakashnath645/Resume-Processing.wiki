@@ -66,7 +66,7 @@
 - [ ] Automated skill verification
 
 ## 🎯 Contributing
-Want to help? Check our [CONTRIBUTING.md](CONTRIBUTING.md) guide and pick a task!
+Want to help? Check our [CONTRIBUTING](Contributing) guide and pick a task!
 
 ## 📝 Notes
 - Roadmap is subject to change based on user feedback
