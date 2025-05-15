@@ -3,13 +3,13 @@
 First off, thank you for considering contributing to this project! Every contribution helps make the Resume Screening Assistant better for everyone.
 
 ## 📋 Table of Contents
-- [Code of Conduct](📜 Code of Conduct)
-- [Getting Started](🚀 Getting Started)
-- [Development Environment](💻 Development Environment)
-- [Making Changes](🛠️ Making Changes)
-- [Submitting Changes](📤 Submitting Changes)
-- [Style Guidelines](📝 Style Guidelines)
-- [Testing](✅ Testing)
+- [Code of Conduct](#📜 Code of Conduct)
+- [Getting Started](#🚀 Getting Started)
+- [Development Environment](#💻 Development Environment)
+- [Making Changes](#🛠️ Making Changes)
+- [Submitting Changes](#📤 Submitting Changes)
+- [Style Guidelines](#📝 Style Guidelines)
+- [Testing](#✅ Testing)
 
 ## 📜 Code of Conduct
 
